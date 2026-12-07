@@ -153,6 +153,12 @@ footer p{margin:.3rem auto;max-width:640px}footer a{display:inline-block;padding
 .stats{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:.8rem}.stat{font-size:.85rem}.stat b{font-size:2rem}.stat.small b{font-size:1rem}
 .wrap>.cl{max-width:1000px;padding-right:22%}
 @media(max-width:800px){.wrap>.cl{padding-right:0}}
+/* Gallery: one framed block of photos, no empty space */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;border:6px solid var(--gold);border-radius:14px;overflow:hidden;background:var(--green2);box-shadow:10px 10px 0 var(--green2)}
+.grid button{border-radius:0;display:block}
+.grid img{height:clamp(220px,26vw,340px);border-radius:0}
+.grid button:last-child:nth-child(odd){grid-column:1/-1}
+@media(max-width:800px){.grid{box-shadow:5px 5px 0 var(--green2);margin-right:5px}.grid img{height:175px}}
 </style>
 </head>
 <body>
